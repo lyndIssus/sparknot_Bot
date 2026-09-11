@@ -1,0 +1,34 @@
+{
+  "nome": "Roc",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Monstrosity",
+    "key": "monstrosity"
+  },
+  "tamanho": {
+    "name": "Gargantuan",
+    "key": "gargantuan"
+  },
+  "alinhamento": "unaligned",
+  "ca": 15,
+  "hp": 248,
+  "velocidade": "walk: 20, unit: feet, fly: 120",
+  "desafio": "11",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Keen Sight: The roc has advantage on Wisdom (Perception) checks that rely on sight."
+  ],
+  "acoes": [
+    "Beak: Melee Weapon Attack: +13 to hit, reach 10 ft., one target. Hit: 27 (4d8 + 9) piercing damage.",
+    "Multiattack: The roc makes two attacks: one with its beak and one with its talons.",
+    "Talons: Melee Weapon Attack: +13 to hit, reach 5 ft., one target. Hit: 23 (4d6 + 9) slashing damage, and the target is grappled (escape DC 19). Until this grapple ends, the target is restrained, and the roc can't use its talons on another target."
+  ],
+  "descricao": "Criatura do SRD 5.1: Roc."
+}

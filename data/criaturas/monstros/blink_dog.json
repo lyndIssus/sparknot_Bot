@@ -1,0 +1,33 @@
+{
+  "nome": "Blink Dog",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Fey",
+    "key": "fey"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "lawful good",
+  "ca": 13,
+  "hp": 22,
+  "velocidade": "walk: 40, unit: feet",
+  "desafio": "0.25",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Keen Hearing and Smell: The dog has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+  ],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) piercing damage.",
+    "Teleport: The dog magically teleports, along with any equipment it is wearing or carrying, up to 40 ft. to an unoccupied space it can see. Before or after teleporting, the dog can make one bite attack."
+  ],
+  "descricao": "Criatura do SRD 5.1: Blink Dog."
+}

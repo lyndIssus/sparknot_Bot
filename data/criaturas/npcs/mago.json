@@ -1,0 +1,36 @@
+{
+  "nome": "Mago",
+  "nomeOriginal": "Mage",
+  "tipo": "NPC",
+  "subtipo": "Humanoide",
+  "papel": "NPC",
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "any alignment",
+  "ca": 12,
+  "hp": 40,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": 6,
+  "atributos": {
+    "for": 9,
+    "des": 14,
+    "con": 11,
+    "int": 17,
+    "sab": 12,
+    "car": 11
+  },
+  "habilidades": [
+    "Spellcasting: The mage is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks). The mage has the following wizard spells prepared:\n\n* Cantrips (at will): fire bolt, light, mage hand, prestidigitation\n* 1st level (4 slots): detect magic, mage armor, magic missile, shield\n* 2nd level (3 slots): misty step, suggestion\n* 3rd level (3 slots): counterspell, fireball, fly\n* 4th level (3 slots): greater invisibility, ice storm\n* 5th level (1 slot): cone of cold"
+  ],
+  "acoes": [
+    "Dagger: Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+  ],
+  "descricao": "",
+  "origem": {
+    "sistema": "D&D 5e",
+    "documento": "SRD 5.1",
+    "fonte": "Open5e"
+  }
+}

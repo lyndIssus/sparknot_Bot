@@ -1,0 +1,36 @@
+{
+  "nome": "Pseudodragon",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Dragon",
+    "key": "dragon"
+  },
+  "tamanho": {
+    "name": "Tiny",
+    "key": "tiny"
+  },
+  "alinhamento": "neutral good",
+  "ca": 13,
+  "hp": 7,
+  "velocidade": "walk: 15, unit: feet, fly: 60",
+  "desafio": "0.25",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Keen Senses: The pseudodragon has advantage on Wisdom (Perception) checks that rely on sight, hearing, or smell.",
+    "Limited Telepathy: The pseudodragon can magically communicate simple ideas, emotions, and images telepathically with any creature within 100 ft. of it that can understand a language.",
+    "Magic Resistance: The pseudodragon has advantage on saving throws against spells and other magical effects.",
+    "Variant: Familiar: The pseudodragon can serve another creature as a familiar, forming a magic, telepathic bond with that willing companion. While the two are bonded, the companion can sense what the pseudodragon senses as long as they are within 1 mile of each other. While the pseudodragon is within 10 feet of its companion, the companion shares the pseudodragon's Magic Resistance trait. At any time and for any reason, the pseudodragon can end its service as a familiar, ending the telepathic bond."
+  ],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage.",
+    "Sting: Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or become poisoned for 1 hour. If the saving throw fails by 5 or more, the target falls unconscious for the same duration, or until it takes damage or another creature uses an action to shake it awake."
+  ],
+  "descricao": "Criatura do SRD 5.1: Pseudodragon."
+}

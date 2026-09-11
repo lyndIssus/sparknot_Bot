@@ -1,0 +1,31 @@
+{
+  "nome": "Frog",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Tiny",
+    "key": "tiny"
+  },
+  "alinhamento": "unaligned",
+  "ca": 11,
+  "hp": 1,
+  "velocidade": "walk: 20, unit: feet, swim: 20",
+  "desafio": "0",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Amphibious: The frog can breathe air and water",
+    "Standing Leap: The frog's long jump is up to 10 ft. and its high jump is up to 5 ft., with or without a running start."
+  ],
+  "acoes": [],
+  "descricao": "Criatura do SRD 5.1: Frog."
+}

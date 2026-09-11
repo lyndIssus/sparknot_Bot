@@ -1,0 +1,32 @@
+{
+  "nome": "Mastiff",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "unaligned",
+  "ca": 12,
+  "hp": 5,
+  "velocidade": "walk: 40, unit: feet",
+  "desafio": "0.125",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Keen Hearing and Smell: The mastiff has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+  ],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) piercing damage. If the target is a creature, it must succeed on a DC 11 Strength saving throw or be knocked prone."
+  ],
+  "descricao": "Criatura do SRD 5.1: Mastiff."
+}

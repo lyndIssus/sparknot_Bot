@@ -1,0 +1,36 @@
+{
+  "nome": "Ice Mephit",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Elemental",
+    "key": "elemental"
+  },
+  "tamanho": {
+    "name": "Small",
+    "key": "small"
+  },
+  "alinhamento": "neutral evil",
+  "ca": 11,
+  "hp": 21,
+  "velocidade": "walk: 30, unit: feet, fly: 30",
+  "desafio": "0.5",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Death Burst: When the mephit dies, it explodes in a burst of jagged ice. Each creature within 5 ft. of it must make a DC 10 Dexterity saving throw, taking 4 (1d8) slashing damage on a failed save, or half as much damage on a successful one.",
+    "False Appearance: While the mephit remains motionless, it is indistinguishable from an ordinary shard of ice.",
+    "Innate Spellcasting (1/Day): The mephit can innately cast _fog cloud_, requiring no material components. Its innate spellcasting ability is Charisma."
+  ],
+  "acoes": [
+    "Claws: Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) slashing damage plus 2 (1d4) cold damage.",
+    "Frost Breath: The mephit exhales a 15-foot cone of cold air. Each creature in that area must succeed on a DC 10 Dexterity saving throw, taking 5 (2d4) cold damage on a failed save, or half as much damage on a successful one.",
+    "Variant: Summon Mephits: The mephit has a 25 percent chance of summoning 1d4 mephits of its kind. A summoned mephit appears in an unoccupied space within 60 feet of its summoner, acts as an ally of its summoner, and can't summon other mephits. It remains for 1 minute, until it or its summoner dies, or until its summoner dismisses it as an action."
+  ],
+  "descricao": "Criatura do SRD 5.1: Ice Mephit."
+}

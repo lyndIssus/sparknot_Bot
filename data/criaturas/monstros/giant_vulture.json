@@ -1,0 +1,35 @@
+{
+  "nome": "Giant Vulture",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "neutral evil",
+  "ca": 10,
+  "hp": 22,
+  "velocidade": "walk: 10, unit: feet, fly: 60",
+  "desafio": "1",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Keen Sight and Smell: The vulture has advantage on Wisdom (Perception) checks that rely on sight or smell.",
+    "Pack Tactics: The vulture has advantage on an attack roll against a creature if at least one of the vulture's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+  ],
+  "acoes": [
+    "Beak: Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) piercing damage.",
+    "Multiattack: The vulture makes two attacks: one with its beak and one with its talons.",
+    "Talons: Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Giant Vulture."
+}

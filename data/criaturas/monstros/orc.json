@@ -1,0 +1,33 @@
+{
+  "nome": "Orc",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Humanoid",
+    "key": "humanoid"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "chaotic evil",
+  "ca": 13,
+  "hp": 15,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": "0.5",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Aggressive: As a bonus action, the orc can move up to its speed toward a hostile creature that it can see."
+  ],
+  "acoes": [
+    "Greataxe: Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 9 (1d12 + 3) slashing damage.",
+    "Javelin: Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 6 (1d6 + 3) piercing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Orc."
+}

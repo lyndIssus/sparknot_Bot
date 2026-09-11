@@ -1,0 +1,30 @@
+{
+  "nome": "Pegasus",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Celestial",
+    "key": "celestial"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "chaotic good",
+  "ca": 12,
+  "hp": 59,
+  "velocidade": "walk: 60, unit: feet, fly: 90",
+  "desafio": "2",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [],
+  "acoes": [
+    "Hooves: Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Pegasus."
+}

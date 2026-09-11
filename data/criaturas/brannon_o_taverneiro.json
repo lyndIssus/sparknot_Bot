@@ -1,0 +1,28 @@
+{
+  "nome": "Brannon, o Taverneiro",
+  "tipo": "NPC",
+  "papel": "taverneiro",
+  "tamanho": "Médio",
+  "alinhamento": "Neutro",
+  "ca": 10,
+  "hp": 8,
+  "velocidade": "9m",
+  "desafio": "—",
+  "atributos": {
+    "for": 12,
+    "des": 10,
+    "con": 12,
+    "int": 11,
+    "sab": 13,
+    "car": 14
+  },
+  "habilidades": [
+    "Conhece boatos locais",
+    "Hospitalidade medida"
+  ],
+  "acoes": [
+    "Servir bebida (ação não-combatente): serve bebida, ganha vantagem em rolagens sociais para acalmar clientes",
+    "Ouvir (interação): pode oferecer informações básicas sobre a cidade por uma pequena gorjeta"
+  ],
+  "descricao": "Homem de meia-idade, com rosto arredondado e cabelos ralos, veste avental de couro manchado. Sua voz é baixa, e o olhar atento revela hábil percepção do que se passa na taverna."
+}

@@ -1,0 +1,32 @@
+{
+  "nome": "Hawk",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Tiny",
+    "key": "tiny"
+  },
+  "alinhamento": "unaligned",
+  "ca": 13,
+  "hp": 1,
+  "velocidade": "walk: 10, unit: feet, fly: 60",
+  "desafio": "0",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Keen Sight: The hawk has advantage on Wisdom (Perception) checks that rely on sight."
+  ],
+  "acoes": [
+    "Talons: Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 1 slashing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Hawk."
+}

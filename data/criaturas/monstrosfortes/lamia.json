@@ -1,0 +1,35 @@
+{
+  "nome": "Lamia",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Monstrosity",
+    "key": "monstrosity"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "chaotic evil",
+  "ca": 13,
+  "hp": 97,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": "4",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Innate Spellcasting: The lamia's innate spellcasting ability is Charisma (spell save DC 13). It can innately cast the following spells, requiring no material components.\n\nAt will: disguise self (any humanoid form), major image\n3/day each: charm person, mirror image, scrying, suggestion\n1/day: geas"
+  ],
+  "acoes": [
+    "Claws: Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) slashing damage.",
+    "Dagger: Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.",
+    "Intoxicating Touch: Melee Spell Attack: +5 to hit, reach 5 ft., one creature. Hit: The target is magically cursed for 1 hour. Until the curse ends, the target has disadvantage on Wisdom saving throws and all ability checks.",
+    "Multiattack: The lamia makes two attacks: one with its claws and one with its dagger or Intoxicating Touch."
+  ],
+  "descricao": "Criatura do SRD 5.1: Lamia."
+}

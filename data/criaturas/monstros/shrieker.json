@@ -1,0 +1,32 @@
+{
+  "nome": "Shrieker",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Plant",
+    "key": "plant"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "unaligned",
+  "ca": 5,
+  "hp": 13,
+  "velocidade": "walk: 0, unit: feet",
+  "desafio": "0",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "False Appearance: While the shrieker remains motionless, it is indistinguishable from an ordinary fungus."
+  ],
+  "acoes": [
+    "Shriek: When bright light or a creature is within 30 feet of the shrieker, it emits a shriek audible within 300 feet of it. The shrieker continues to shriek until the disturbance moves out of range and for 1d4 of the shrieker's turns afterward"
+  ],
+  "descricao": "Criatura do SRD 5.1: Shrieker."
+}

@@ -1,0 +1,36 @@
+{
+  "nome": "Cultista",
+  "nomeOriginal": "Cultist",
+  "tipo": "NPC",
+  "subtipo": "Humanoide",
+  "papel": "NPC",
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "any non-good alignment",
+  "ca": 12,
+  "hp": 9,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": 0.125,
+  "atributos": {
+    "for": 11,
+    "des": 12,
+    "con": 10,
+    "int": 10,
+    "sab": 11,
+    "car": 10
+  },
+  "habilidades": [
+    "Dark Devotion: The cultist has advantage on saving throws against being charmed or frightened."
+  ],
+  "acoes": [
+    "Scimitar: Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 4 (1d6 + 1) slashing damage."
+  ],
+  "descricao": "",
+  "origem": {
+    "sistema": "D&D 5e",
+    "documento": "SRD 5.1",
+    "fonte": "Open5e"
+  }
+}

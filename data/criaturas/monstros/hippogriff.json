@@ -1,0 +1,34 @@
+{
+  "nome": "Hippogriff",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Monstrosity",
+    "key": "monstrosity"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "unaligned",
+  "ca": 11,
+  "hp": 19,
+  "velocidade": "walk: 40, unit: feet, fly: 60",
+  "desafio": "1",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Keen Sight: The hippogriff has advantage on Wisdom (Perception) checks that rely on sight."
+  ],
+  "acoes": [
+    "Beak: Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage.",
+    "Claws: Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage.",
+    "Multiattack: The hippogriff makes two attacks: one with its beak and one with its claws."
+  ],
+  "descricao": "Criatura do SRD 5.1: Hippogriff."
+}

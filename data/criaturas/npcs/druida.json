@@ -1,0 +1,36 @@
+{
+  "nome": "Druida",
+  "nomeOriginal": "Druid",
+  "tipo": "NPC",
+  "subtipo": "Humanoide",
+  "papel": "NPC",
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "any alignment",
+  "ca": 11,
+  "hp": 27,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": 2,
+  "atributos": {
+    "for": 10,
+    "des": 12,
+    "con": 13,
+    "int": 12,
+    "sab": 15,
+    "car": 11
+  },
+  "habilidades": [
+    "Spellcasting: The druid is a 4th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). It has the following druid spells prepared:\n\n* Cantrips (at will): druidcraft, produce flame, shillelagh\n* 1st level (4 slots): entangle, longstrider, speak with animals, thunderwave\n* 2nd level (3 slots): animal messenger, barkskin"
+  ],
+  "acoes": [
+    "Quarterstaff: Melee Weapon Attack: +2 to hit (+4 to hit with shillelagh), reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage, or 6 (1d8 + 2) bludgeoning damage with shillelagh or if wielded with two hands."
+  ],
+  "descricao": "",
+  "origem": {
+    "sistema": "D&D 5e",
+    "documento": "SRD 5.1",
+    "fonte": "Open5e"
+  }
+}

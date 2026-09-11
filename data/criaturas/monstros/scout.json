@@ -1,0 +1,34 @@
+{
+  "nome": "Scout",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Humanoid",
+    "key": "humanoid"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "any alignment",
+  "ca": 13,
+  "hp": 16,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": "0.5",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Keen Hearing and Sight: The scout has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+  ],
+  "acoes": [
+    "Longbow: Ranged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
+    "Multiattack: The scout makes two melee attacks or two ranged attacks.",
+    "Shortsword: Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Scout."
+}

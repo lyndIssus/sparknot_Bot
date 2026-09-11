@@ -1,0 +1,34 @@
+{
+  "nome": "Swarm of Bats",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "unaligned",
+  "ca": 12,
+  "hp": 22,
+  "velocidade": "walk: 0, unit: feet, fly: 30",
+  "desafio": "0.25",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Echolocation: The swarm can't use its blindsight while deafened.",
+    "Keen Hearing: The swarm has advantage on Wisdom (Perception) checks that rely on hearing.",
+    "Swarm: The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny bat. The swarm can't regain hit points or gain temporary hit points."
+  ],
+  "acoes": [
+    "Bites: Melee Weapon Attack: +4 to hit, reach 0 ft., one creature in the swarm's space. Hit: 5 (2d4) piercing damage, or 2 (1d4) piercing damage if the swarm has half of its hit points or fewer."
+  ],
+  "descricao": "Criatura do SRD 5.1: Swarm of Bats."
+}

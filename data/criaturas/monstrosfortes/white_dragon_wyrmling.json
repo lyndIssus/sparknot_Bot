@@ -1,0 +1,31 @@
+{
+  "nome": "White Dragon Wyrmling",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Dragon",
+    "key": "dragon"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "chaotic evil",
+  "ca": 16,
+  "hp": 32,
+  "velocidade": "walk: 30, unit: feet, fly: 60, burrow: 15, swim: 30",
+  "desafio": "2",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (1d10 + 2) piercing damage plus 2 (1d4) cold damage.",
+    "Cold Breath: The dragon exhales an icy blast of hail in a 15-foot cone. Each creature in that area must make a DC 12 Constitution saving throw, taking 22 (5d8) cold damage on a failed save, or half as much damage on a successful one."
+  ],
+  "descricao": "Criatura do SRD 5.1: White Dragon Wyrmling."
+}

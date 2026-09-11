@@ -1,0 +1,32 @@
+{
+  "nome": "Giant Fire Beetle",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Small",
+    "key": "small"
+  },
+  "alinhamento": "unaligned",
+  "ca": 13,
+  "hp": 4,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": "0",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Illumination: The beetle sheds bright light in a 10-foot radius and dim light for an additional 10 ft.."
+  ],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 2 (1d6 - 1) slashing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Giant Fire Beetle."
+}

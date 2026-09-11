@@ -1,0 +1,35 @@
+{
+  "nome": "Young White Dragon",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Dragon",
+    "key": "dragon"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "chaotic evil",
+  "ca": 17,
+  "hp": 133,
+  "velocidade": "walk: 40, unit: feet, fly: 80, burrow: 20, swim: 40",
+  "desafio": "6",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Ice Walk: The dragon can move across and climb icy surfaces without needing to make an ability check. Additionally, difficult terrain composed of ice or snow doesn't cost it extra movement."
+  ],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) piercing damage plus 4 (1d8) cold damage.",
+    "Claw: Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.",
+    "Cold Breath: The dragon exhales an icy blast in a 30-foot cone. Each creature in that area must make a DC 15 Constitution saving throw, taking 45 (10d8) cold damage on a failed save, or half as much damage on a successful one.",
+    "Multiattack: The dragon makes three attacks: one with its bite and two with its claws."
+  ],
+  "descricao": "Criatura do SRD 5.1: Young White Dragon."
+}

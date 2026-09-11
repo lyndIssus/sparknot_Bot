@@ -1,0 +1,33 @@
+{
+  "nome": "Wyvern",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Dragon",
+    "key": "dragon"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "unaligned",
+  "ca": 13,
+  "hp": 110,
+  "velocidade": "walk: 20, unit: feet, fly: 80",
+  "desafio": "6",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +7 to hit, reach 10 ft., one creature. Hit: 11 (2d6 + 4) piercing damage.",
+    "Claws: Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage.",
+    "Multiattack: The wyvern makes two attacks: one with its bite and one with its stinger. While flying, it can use its claws in place of one other attack.",
+    "Stinger: Melee Weapon Attack: +7 to hit, reach 10 ft., one creature. Hit: 11 (2d6 + 4) piercing damage. The target must make a DC 15 Constitution saving throw, taking 24 (7d6) poison damage on a failed save, or half as much damage on a successful one."
+  ],
+  "descricao": "Criatura do SRD 5.1: Wyvern."
+}

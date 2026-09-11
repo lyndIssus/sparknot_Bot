@@ -1,0 +1,32 @@
+{
+  "nome": "Tribal Warrior",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Humanoid",
+    "key": "humanoid"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "any alignment",
+  "ca": 12,
+  "hp": 11,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": "0.125",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Pack Tactics: The warrior has advantage on an attack roll against a creature if at least one of the warrior's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+  ],
+  "acoes": [
+    "Spear: Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d6 + 1) piercing damage, or 5 (1d8 + 1) piercing damage if used with two hands to make a melee attack."
+  ],
+  "descricao": "Criatura do SRD 5.1: Tribal Warrior."
+}

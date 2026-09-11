@@ -1,0 +1,32 @@
+{
+  "nome": "Crab",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Tiny",
+    "key": "tiny"
+  },
+  "alinhamento": "unaligned",
+  "ca": 11,
+  "hp": 2,
+  "velocidade": "walk: 20, unit: feet, swim: 20",
+  "desafio": "0",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Amphibious: The crab can breathe air and water."
+  ],
+  "acoes": [
+    "Claw: Melee Weapon Attack: +0 to hit, reach 5 ft., one target. Hit: 1 bludgeoning damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Crab."
+}

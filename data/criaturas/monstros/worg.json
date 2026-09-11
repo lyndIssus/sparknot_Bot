@@ -1,0 +1,32 @@
+{
+  "nome": "Worg",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Monstrosity",
+    "key": "monstrosity"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "neutral evil",
+  "ca": 13,
+  "hp": 26,
+  "velocidade": "walk: 50, unit: feet",
+  "desafio": "0.5",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Keen Hearing and Smell: The worg has advantage on Wisdom (Perception) checks that rely on hearing or smell."
+  ],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone."
+  ],
+  "descricao": "Criatura do SRD 5.1: Worg."
+}

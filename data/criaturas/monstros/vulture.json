@@ -1,0 +1,33 @@
+{
+  "nome": "Vulture",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "unaligned",
+  "ca": 10,
+  "hp": 5,
+  "velocidade": "walk: 10, unit: feet, fly: 50",
+  "desafio": "0",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Keen Sight and Smell: The vulture has advantage on Wisdom (Perception) checks that rely on sight or smell.",
+    "Pack Tactics: The vulture has advantage on an attack roll against a creature if at least one of the vulture's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+  ],
+  "acoes": [
+    "Beak: Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 2 (1d4) piercing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Vulture."
+}

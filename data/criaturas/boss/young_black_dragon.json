@@ -1,0 +1,35 @@
+{
+  "nome": "Young Black Dragon",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Dragon",
+    "key": "dragon"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "chaotic evil",
+  "ca": 18,
+  "hp": 127,
+  "velocidade": "walk: 40, unit: feet, fly: 80, swim: 40",
+  "desafio": "7",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Amphibious: The dragon can breathe air and water."
+  ],
+  "acoes": [
+    "Acid Breath: The dragon exhales acid in a 30-foot line that is 5 feet wide. Each creature in that line must make a DC 14 Dexterity saving throw, taking 49 (11d8) acid damage on a failed save, or half as much damage on a successful one.",
+    "Bite: Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) piercing damage plus 4 (1d8) acid damage.",
+    "Claw: Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.",
+    "Multiattack: The dragon makes three attacks: one with its bite and two with its claws."
+  ],
+  "descricao": "Criatura do SRD 5.1: Young Black Dragon."
+}

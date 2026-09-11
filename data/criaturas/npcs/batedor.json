@@ -1,0 +1,38 @@
+{
+  "nome": "Batedor",
+  "nomeOriginal": "Scout",
+  "tipo": "NPC",
+  "subtipo": "Humanoide",
+  "papel": "NPC",
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "any alignment",
+  "ca": 13,
+  "hp": 16,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": 0.5,
+  "atributos": {
+    "for": 11,
+    "des": 14,
+    "con": 12,
+    "int": 11,
+    "sab": 13,
+    "car": 11
+  },
+  "habilidades": [
+    "Keen Hearing and Sight: The scout has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+  ],
+  "acoes": [
+    "Longbow: Ranged Weapon Attack: +4 to hit, range 150/600 ft., one target. Hit: 6 (1d8 + 2) piercing damage.",
+    "Multiattack: The scout makes two melee attacks or two ranged attacks.",
+    "Shortsword: Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage."
+  ],
+  "descricao": "",
+  "origem": {
+    "sistema": "D&D 5e",
+    "documento": "SRD 5.1",
+    "fonte": "Open5e"
+  }
+}

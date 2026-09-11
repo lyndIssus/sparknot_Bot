@@ -1,0 +1,33 @@
+{
+  "nome": "Goat",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "unaligned",
+  "ca": 10,
+  "hp": 4,
+  "velocidade": "walk: 40, unit: feet",
+  "desafio": "0",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Charge: If the goat moves at least 20 ft. straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 2 (1d4) bludgeoning damage. If the target is a creature, it must succeed on a DC 10 Strength saving throw or be knocked prone.",
+    "Sure-Footed: The goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone."
+  ],
+  "acoes": [
+    "Ram: Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Goat."
+}

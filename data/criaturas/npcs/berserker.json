@@ -1,0 +1,36 @@
+{
+  "nome": "Berserker",
+  "nomeOriginal": "Berserker",
+  "tipo": "NPC",
+  "subtipo": "Humanoide",
+  "papel": "NPC",
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "any chaotic alignment",
+  "ca": 13,
+  "hp": 67,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": 2,
+  "atributos": {
+    "for": 16,
+    "des": 12,
+    "con": 17,
+    "int": 9,
+    "sab": 11,
+    "car": 9
+  },
+  "habilidades": [
+    "Reckless: At the start of its turn, the berserker can gain advantage on all melee weapon attack rolls during that turn, but attack rolls against it have advantage until the start of its next turn."
+  ],
+  "acoes": [
+    "Greataxe: Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 9 (1d12 + 3) slashing damage."
+  ],
+  "descricao": "",
+  "origem": {
+    "sistema": "D&D 5e",
+    "documento": "SRD 5.1",
+    "fonte": "Open5e"
+  }
+}

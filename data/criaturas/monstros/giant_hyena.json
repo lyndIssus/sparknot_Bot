@@ -1,0 +1,32 @@
+{
+  "nome": "Giant Hyena",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "unaligned",
+  "ca": 12,
+  "hp": 45,
+  "velocidade": "walk: 50, unit: feet",
+  "desafio": "1",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Rampage: When the hyena reduces a creature to 0 hit points with a melee attack on its turn, the hyena can take a bonus action to move up to half its speed and make a bite attack."
+  ],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Giant Hyena."
+}

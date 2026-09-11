@@ -1,0 +1,33 @@
+{
+  "nome": "Lemure",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Fiend",
+    "key": "fiend"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "lawful evil",
+  "ca": 7,
+  "hp": 13,
+  "velocidade": "walk: 15, unit: feet",
+  "desafio": "0",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Devil's Sight: Magical darkness doesn't impede the lemure's darkvision.",
+    "Hellish Rejuvenation: A lemure that dies in the Nine Hells comes back to life with all its hit points in 1d10 days unless it is killed by a good-aligned creature with a bless spell cast on that creature or its remains are sprinkled with holy water."
+  ],
+  "acoes": [
+    "Fist: Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Lemure."
+}

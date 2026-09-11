@@ -1,0 +1,30 @@
+{
+  "nome": "Cockatrice",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Monstrosity",
+    "key": "monstrosity"
+  },
+  "tamanho": {
+    "name": "Small",
+    "key": "small"
+  },
+  "alinhamento": "unaligned",
+  "ca": 11,
+  "hp": 27,
+  "velocidade": "walk: 20, unit: feet, fly: 40",
+  "desafio": "0.5",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) piercing damage, and the target must succeed on a DC 11 Constitution saving throw against being magically petrified. On a failed save, the creature begins to turn to stone and is restrained. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is petrified for 24 hours."
+  ],
+  "descricao": "Criatura do SRD 5.1: Cockatrice."
+}

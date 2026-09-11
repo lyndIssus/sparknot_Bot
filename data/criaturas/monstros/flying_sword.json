@@ -1,0 +1,33 @@
+{
+  "nome": "Flying Sword",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Construct",
+    "key": "construct"
+  },
+  "tamanho": {
+    "name": "Small",
+    "key": "small"
+  },
+  "alinhamento": "unaligned",
+  "ca": 17,
+  "hp": 17,
+  "velocidade": "walk: 0, unit: feet, fly: 50, hover: true",
+  "desafio": "0.25",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Antimagic Susceptibility: The sword is incapacitated while in the area of an antimagic field. If targeted by dispel magic, the sword must succeed on a Constitution saving throw against the caster's spell save DC or fall unconscious for 1 minute.",
+    "False Appearance: While the sword remains motionless and isn't flying, it is indistinguishable from a normal sword."
+  ],
+  "acoes": [
+    "Longsword: Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) slashing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Flying Sword."
+}

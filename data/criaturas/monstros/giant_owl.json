@@ -1,0 +1,33 @@
+{
+  "nome": "Giant Owl",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "neutral",
+  "ca": 12,
+  "hp": 19,
+  "velocidade": "walk: 5, unit: feet, fly: 60",
+  "desafio": "0.25",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Flyby: The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach.",
+    "Keen Hearing and Sight: The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight."
+  ],
+  "acoes": [
+    "Talons: Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 8 (2d6 + 1) slashing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Giant Owl."
+}

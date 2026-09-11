@@ -1,0 +1,33 @@
+{
+  "nome": "Bandit Captain",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Humanoid",
+    "key": "humanoid"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "any non-lawful alignment",
+  "ca": 15,
+  "hp": 65,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": "2",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [],
+  "acoes": [
+    "Dagger: Melee or Ranged Weapon Attack: +5 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 5 (1d4 + 3) piercing damage.",
+    "Multiattack: The captain makes three melee attacks: two with its scimitar and one with its dagger. Or the captain makes two ranged attacks with its daggers.",
+    "Parry: The captain adds 2 to its AC against one melee attack that would hit it. To do so, the captain must see the attacker and be wielding a melee weapon.",
+    "Scimitar: Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Bandit Captain."
+}

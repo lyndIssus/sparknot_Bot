@@ -1,0 +1,35 @@
+{
+  "nome": "Nobre",
+  "nomeOriginal": "Noble",
+  "tipo": "NPC",
+  "subtipo": "Humanoide",
+  "papel": "NPC",
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "any alignment",
+  "ca": 15,
+  "hp": 9,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": 0.125,
+  "atributos": {
+    "for": 11,
+    "des": 12,
+    "con": 11,
+    "int": 12,
+    "sab": 14,
+    "car": 16
+  },
+  "habilidades": [],
+  "acoes": [
+    "Parry: The noble adds 2 to its AC against one melee attack that would hit it. To do so, the noble must see the attacker and be wielding a melee weapon.",
+    "Rapier: Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 5 (1d8 + 1) piercing damage."
+  ],
+  "descricao": "",
+  "origem": {
+    "sistema": "D&D 5e",
+    "documento": "SRD 5.1",
+    "fonte": "Open5e"
+  }
+}

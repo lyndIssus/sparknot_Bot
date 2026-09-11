@@ -1,0 +1,34 @@
+{
+  "nome": "Thug",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Humanoid",
+    "key": "humanoid"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "any non-good alignment",
+  "ca": 11,
+  "hp": 32,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": "0.5",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Pack Tactics: The thug has advantage on an attack roll against a creature if at least one of the thug's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+  ],
+  "acoes": [
+    "Heavy Crossbow: Ranged Weapon Attack: +2 to hit, range 100/400 ft., one target. Hit: 5 (1d10) piercing damage.",
+    "Mace: Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) bludgeoning damage.",
+    "Multiattack: The thug makes two melee attacks."
+  ],
+  "descricao": "Criatura do SRD 5.1: Thug."
+}

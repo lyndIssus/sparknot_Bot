@@ -1,0 +1,23 @@
+{
+  "nome": "henry",
+  "nivel": 5,
+  "xp": 0,
+  "hp": 10,
+  "hpMax": 10,
+  "classe": "guerreiro",
+  "raca": "humano",
+  "atributos": {
+    "for": 15,
+    "des": 12,
+    "con": 14,
+    "int": 10,
+    "sab": 8,
+    "car": 11
+  },
+  "moedas": {
+    "ouro": 0,
+    "prata": 0,
+    "cobre": 0
+  },
+  "inventario": []
+}

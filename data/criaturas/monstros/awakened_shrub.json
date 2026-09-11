@@ -1,0 +1,32 @@
+{
+  "nome": "Awakened Shrub",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Plant",
+    "key": "plant"
+  },
+  "tamanho": {
+    "name": "Small",
+    "key": "small"
+  },
+  "alinhamento": "unaligned",
+  "ca": 9,
+  "hp": 10,
+  "velocidade": "walk: 20, unit: feet",
+  "desafio": "0",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "False Appearance: While the shrub remains motionless, it is indistinguishable from a normal shrub."
+  ],
+  "acoes": [
+    "Rake: Melee Weapon Attack: +1 to hit, reach 5 ft., one target. Hit: 1 (1d4 - 1) slashing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Awakened Shrub."
+}

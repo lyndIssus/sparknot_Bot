@@ -1,0 +1,37 @@
+{
+  "nome": "Veterano",
+  "nomeOriginal": "Veteran",
+  "tipo": "NPC",
+  "subtipo": "Humanoide",
+  "papel": "NPC",
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "any alignment",
+  "ca": 17,
+  "hp": 58,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": 3,
+  "atributos": {
+    "for": 16,
+    "des": 13,
+    "con": 14,
+    "int": 10,
+    "sab": 11,
+    "car": 10
+  },
+  "habilidades": [],
+  "acoes": [
+    "Heavy Crossbow: Ranged Weapon Attack: +3 to hit, range 100/400 ft., one target. Hit: 6 (1d10 + 1) piercing damage.",
+    "Longsword: Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage, or 8 (1d10 + 3) slashing damage if used with two hands.",
+    "Multiattack: The veteran makes two longsword attacks. If it has a shortsword drawn, it can also make a shortsword attack.",
+    "Shortsword: Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage."
+  ],
+  "descricao": "",
+  "origem": {
+    "sistema": "D&D 5e",
+    "documento": "SRD 5.1",
+    "fonte": "Open5e"
+  }
+}

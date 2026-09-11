@@ -1,0 +1,34 @@
+{
+  "nome": "Brown Bear",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "unaligned",
+  "ca": 11,
+  "hp": 34,
+  "velocidade": "walk: 40, unit: feet, climb: 30",
+  "desafio": "1",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Keen Smell: The bear has advantage on Wisdom (Perception) checks that rely on smell."
+  ],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) piercing damage.",
+    "Claws: Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.",
+    "Multiattack: The bear makes two attacks: one with its bite and one with its claws."
+  ],
+  "descricao": "Criatura do SRD 5.1: Brown Bear."
+}

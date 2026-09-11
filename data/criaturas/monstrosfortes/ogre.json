@@ -1,0 +1,31 @@
+{
+  "nome": "Ogre",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Giant",
+    "key": "giant"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "chaotic evil",
+  "ca": 11,
+  "hp": 59,
+  "velocidade": "walk: 40, unit: feet",
+  "desafio": "2",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [],
+  "acoes": [
+    "Greatclub: Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage.",
+    "Javelin: Melee or Ranged Weapon Attack: +6 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 11 (2d6 + 4) piercing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Ogre."
+}

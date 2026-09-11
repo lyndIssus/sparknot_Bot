@@ -1,0 +1,36 @@
+{
+  "nome": "Guerreiro Tribal",
+  "nomeOriginal": "Tribal Warrior",
+  "tipo": "NPC",
+  "subtipo": "Humanoide",
+  "papel": "NPC",
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "any alignment",
+  "ca": 12,
+  "hp": 11,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": 0.125,
+  "atributos": {
+    "for": 13,
+    "des": 11,
+    "con": 12,
+    "int": 8,
+    "sab": 11,
+    "car": 8
+  },
+  "habilidades": [
+    "Pack Tactics: The warrior has advantage on an attack roll against a creature if at least one of the warrior's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+  ],
+  "acoes": [
+    "Spear: Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d6 + 1) piercing damage, or 5 (1d8 + 1) piercing damage if used with two hands to make a melee attack."
+  ],
+  "descricao": "",
+  "origem": {
+    "sistema": "D&D 5e",
+    "documento": "SRD 5.1",
+    "fonte": "Open5e"
+  }
+}

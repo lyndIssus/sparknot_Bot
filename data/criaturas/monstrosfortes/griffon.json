@@ -1,0 +1,34 @@
+{
+  "nome": "Griffon",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Monstrosity",
+    "key": "monstrosity"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "unaligned",
+  "ca": 12,
+  "hp": 59,
+  "velocidade": "walk: 30, unit: feet, fly: 80",
+  "desafio": "2",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Keen Sight: The griffon has advantage on Wisdom (Perception) checks that rely on sight."
+  ],
+  "acoes": [
+    "Beak: Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) piercing damage.",
+    "Claws: Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.",
+    "Multiattack: The griffon makes two attacks: one with its beak and one with its claws."
+  ],
+  "descricao": "Criatura do SRD 5.1: Griffon."
+}

@@ -1,0 +1,33 @@
+{
+  "nome": "Hunter Shark",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "unaligned",
+  "ca": 12,
+  "hp": 45,
+  "velocidade": "walk: 0, unit: feet, swim: 40",
+  "desafio": "2",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Blood Frenzy: The shark has advantage on melee attack rolls against any creature that doesn't have all its hit points.",
+    "Water Breathing: The shark can breathe only underwater."
+  ],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) piercing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Hunter Shark."
+}

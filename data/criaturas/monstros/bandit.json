@@ -1,0 +1,31 @@
+{
+  "nome": "Bandit",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Humanoid",
+    "key": "humanoid"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "any non-lawful alignment",
+  "ca": 12,
+  "hp": 11,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": "0.125",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [],
+  "acoes": [
+    "Light Crossbow: Ranged Weapon Attack: +3 to hit, range 80/320 ft., one target. Hit: 5 (1d8 + 1) piercing damage.",
+    "Scimitar: Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) slashing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Bandit."
+}

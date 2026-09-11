@@ -1,0 +1,30 @@
+{
+  "nome": "Scorpion",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Tiny",
+    "key": "tiny"
+  },
+  "alinhamento": "unaligned",
+  "ca": 11,
+  "hp": 1,
+  "velocidade": "walk: 10, unit: feet",
+  "desafio": "0",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [],
+  "acoes": [
+    "Sting: Melee Weapon Attack: +2 to hit, reach 5 ft., one creature. Hit: 1 piercing damage, and the target must make a DC 9 Constitution saving throw, taking 4 (1d8) poison damage on a failed save, or half as much damage on a successful one."
+  ],
+  "descricao": "Criatura do SRD 5.1: Scorpion."
+}

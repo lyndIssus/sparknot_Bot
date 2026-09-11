@@ -1,0 +1,35 @@
+{
+  "nome": "Stone Giant",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Giant",
+    "key": "giant"
+  },
+  "tamanho": {
+    "name": "Huge",
+    "key": "huge"
+  },
+  "alinhamento": "neutral",
+  "ca": 17,
+  "hp": 126,
+  "velocidade": "walk: 40, unit: feet",
+  "desafio": "7",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Stone Camouflage: The giant has advantage on Dexterity (Stealth) checks made to hide in rocky terrain."
+  ],
+  "acoes": [
+    "Greatclub: Melee Weapon Attack: +9 to hit, reach 15 ft., one target. Hit: 19 (3d8 + 6) bludgeoning damage.",
+    "Multiattack: The giant makes two greatclub attacks.",
+    "Rock: Ranged Weapon Attack: +9 to hit, range 60/240 ft., one target. Hit: 28 (4d10 + 6) bludgeoning damage. If the target is a creature, it must succeed on a DC 17 Strength saving throw or be knocked prone.",
+    "Rock Catching: If a rock or similar object is hurled at the giant, the giant can, with a successful DC 10 Dexterity saving throw, catch the missile and take no bludgeoning damage from it."
+  ],
+  "descricao": "Criatura do SRD 5.1: Stone Giant."
+}

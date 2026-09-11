@@ -1,0 +1,31 @@
+{
+  "nome": "Red Dragon Wyrmling",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Dragon",
+    "key": "dragon"
+  },
+  "tamanho": {
+    "name": "Medium",
+    "key": "medium"
+  },
+  "alinhamento": "chaotic evil",
+  "ca": 17,
+  "hp": 75,
+  "velocidade": "walk: 30, unit: feet, fly: 60, climb: 30",
+  "desafio": "4",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9 (1d10 + 4) piercing damage plus 3 (1d6) fire damage.",
+    "Fire Breath: The dragon exhales fire in a 15-foot cone. Each creature in that area must make a DC 13 Dexterity saving throw, taking 24 (7d6) fire damage on a failed save, or half as much damage on a successful one."
+  ],
+  "descricao": "Criatura do SRD 5.1: Red Dragon Wyrmling."
+}

@@ -1,0 +1,30 @@
+{
+  "nome": "Camel",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "unaligned",
+  "ca": 9,
+  "hp": 15,
+  "velocidade": "walk: 50, unit: feet",
+  "desafio": "0.125",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Camel."
+}

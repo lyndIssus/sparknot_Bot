@@ -1,0 +1,33 @@
+{
+  "nome": "Giant Rat",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Beast",
+    "key": "beast"
+  },
+  "tamanho": {
+    "name": "Small",
+    "key": "small"
+  },
+  "alinhamento": "unaligned",
+  "ca": 12,
+  "hp": 7,
+  "velocidade": "walk: 30, unit: feet",
+  "desafio": "0.125",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Keen Smell: The rat has advantage on Wisdom (Perception) checks that rely on smell.",
+    "Pack Tactics: The rat has advantage on an attack roll against a creature if at least one of the rat's allies is within 5 ft. of the creature and the ally isn't incapacitated."
+  ],
+  "acoes": [
+    "Bite: Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage."
+  ],
+  "descricao": "Criatura do SRD 5.1: Giant Rat."
+}

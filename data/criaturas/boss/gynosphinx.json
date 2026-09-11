@@ -1,0 +1,38 @@
+{
+  "nome": "Gynosphinx",
+  "categoria": "monstro",
+  "tipo": {
+    "name": "Monstrosity",
+    "key": "monstrosity"
+  },
+  "tamanho": {
+    "name": "Large",
+    "key": "large"
+  },
+  "alinhamento": "lawful neutral",
+  "ca": 17,
+  "hp": 136,
+  "velocidade": "walk: 40, unit: feet, fly: 60",
+  "desafio": "11",
+  "atributos": {
+    "for": 10,
+    "des": 10,
+    "con": 10,
+    "int": 10,
+    "sab": 10,
+    "car": 10
+  },
+  "habilidades": [
+    "Inscrutable: The sphinx is immune to any effect that would sense its emotions or read its thoughts, as well as any divination spell that it refuses. Wisdom (Insight) checks made to ascertain the sphinx's intentions or sincerity have disadvantage.",
+    "Magic Weapons: The sphinx's weapon attacks are magical.",
+    "Spellcasting: The sphinx is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks). It requires no material components to cast its spells. The sphinx has the following wizard spells prepared:\n\n* Cantrips (at will): mage hand, minor illusion, prestidigitation\n* 1st level (4 slots): detect magic, identify, shield\n* 2nd level (3 slots): darkness, locate object, suggestion\n* 3rd level (3 slots): dispel magic, remove curse, tongues\n* 4th level (3 slots): banishment, greater invisibility\n* 5th level (1 slot): legend lore"
+  ],
+  "acoes": [
+    "Cast a Spell: The sphinx casts a spell from its list of prepared spells, using a spell slot as normal.",
+    "Claw: Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage.",
+    "Claw Attack: The sphinx makes one claw attack.",
+    "Multiattack: The sphinx makes two claw attacks.",
+    "Teleport: The sphinx magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see."
+  ],
+  "descricao": "Criatura do SRD 5.1: Gynosphinx."
+}
